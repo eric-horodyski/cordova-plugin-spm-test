@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plugin id="cordova-plugin-spm-test"
+  version="1.0.0"
+  xmlns="http://apache.org/cordova/ns/plugins/1.0">
+
+  <name>SPM Test Plugin</name>
+  <description>A test Cordova plugin with an SPM dependency</description>
+  <license>MIT</license>
+
+  <js-module name="SpmTest" src="www/SpmTest.js">
+    <clobbers target="cordova.plugins.SpmTest"/>
+  </js-module>
+
+  <platform name="ios" package="swift">
+    <config-file target="config.xml" parent="/*">
+      <feature name="SpmTestPlugin">
+        <param name="ios-package" value="SpmTestPlugin"/>
+      </feature>
+    </config-file>
+
+    <source-file src="src/ios/SpmTestPlugin.swift"/>
+  </platform>
+
+</plugin>

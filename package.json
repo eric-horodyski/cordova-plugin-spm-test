@@ -1,0 +1,12 @@
+{
+  "name": "cordova-plugin-spm-test",
+  "version": "1.0.0",
+  "description": "A test Cordova plugin with an SPM dependency",
+  "cordova": {
+    "id": "cordova-plugin-spm-test",
+    "platforms": ["ios"]
+  },
+  "keywords": ["cordova", "ecosystem:cordova", "cordova-ios"],
+  "author": "Test",
+  "license": "MIT"
+}
